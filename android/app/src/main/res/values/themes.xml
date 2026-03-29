@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EcoFacts" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Theme customizations will be handled by Compose -->
+    </style>
+</resources>
